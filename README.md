@@ -30,8 +30,7 @@ Windows blocks automatic updates there.
 ## Requirements
 
 - **Windows 10 or 11**, 64-bit.
-- **FFmpeg must be installed.** rinuploader uses FFmpeg to read and convert
-  videos but doesn't include it. See below.
+- **An internet connection the first time you open it** (see FFmpeg below).
 - **Optional: an Nvidia GPU** makes HDR conversion much faster. Without one,
   turn off **Use Nvidia GPU** in the app; it then uses your CPU, which is
   slower but works on any PC.
@@ -40,22 +39,21 @@ Windows blocks automatic updates there.
   [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)
   from Microsoft.
 
-### Installing FFmpeg
+### FFmpeg (set up automatically)
 
-The easiest way is one command. Open **Terminal** or **PowerShell** and run:
+rinuploader uses FFmpeg to read and convert videos. **You don't need to
+install it.** The first time you open the app, it downloads FFmpeg by itself
+(about 114 MB, one time only) and shows the progress where the drop box
+normally is. After that it works offline.
 
-```powershell
-winget install Gyan.FFmpeg
-```
-
-Then **close and reopen rinuploader** so it can find FFmpeg.
-
-To check it worked, open a new terminal and run `ffmpeg -version`. It
-should print a version number instead of an error.
-
-If you install FFmpeg another way, use a **full** build: HDR conversion needs
-its `zscale` (zimg) and `libx265` features, and the GPU option needs
-`hevc_nvenc`. FFmpeg must be on your `PATH`.
+- It downloads FFmpeg 9.1 from FFmpeg's official Windows builds by
+  [gyan.dev](https://www.gyan.dev/ffmpeg/builds/), and checks it's the exact
+  expected file before using it.
+- It's kept in `%LOCALAPPDATA%\com.root.rinuploader\ffmpeg`.
+- If you already have FFmpeg installed with everything the app needs, it
+  uses yours and downloads nothing.
+- If the download fails (for example you're offline), the app tells you why
+  and shows a **Try again** button.
 
 ## Recommended export settings
 
@@ -109,11 +107,15 @@ GitHub account). It helps a lot to include:
 - **About the video**: resolution, frame rate, length, and where it came from
   (phone, editing app, screen recording…). The app shows most of this when
   you pick the video.
-- **Your rinuploader version** (the release you downloaded, e.g. `v0.2.0`;
+- **Your rinuploader version** (the release you downloaded, e.g. `v0.2.2`;
   or right-click `rinuploader.exe` → **Properties** → **Details**) and your
   Windows version.
 
 ## Licenses
 
-rinuploader runs the FFmpeg program installed on your PC. FFmpeg is a
-separate project with its own license; see [ffmpeg.org](https://ffmpeg.org).
+rinuploader runs FFmpeg as a separate program. It doesn't include FFmpeg;
+it downloads gyan.dev's build of it on first use (or uses yours). FFmpeg is
+a separate project with its own license (GPL for this build); see
+[ffmpeg.org](https://ffmpeg.org/legal.html) and
+[gyan.dev](https://www.gyan.dev/ffmpeg/builds/), where its source code is
+linked.
