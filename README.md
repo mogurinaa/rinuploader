@@ -58,6 +58,22 @@ If you install FFmpeg another way, use a **full** build: HDR conversion needs
 its `zscale` (zimg) and `libx265` features, and the GPU option needs
 `hevc_nvenc`. FFmpeg must be on your `PATH`.
 
+## Recommended export settings
+
+When you export your video from your editing app, before opening it in
+rinuploader:
+
+| Setting    | Recommended                                                  |
+| ---------- | ------------------------------------------------------------ |
+| File size  | **Under 200 MB** (rinuploader accepts up to 300 MB)          |
+| Bitrate    | **Around 30 Mbps at most** for short clips; **lower** for longer clips |
+| Resolution | **1080p**                                                    |
+
+## Uploading to TikTok
+
+If TikTok's **content check lite** keeps loading for a long time after you
+add the video, **just post it**.
+
 ## Updates
 
 rinuploader checks this page for a new version each time it starts. When
@@ -79,9 +95,13 @@ the app won't install it.
   to the original the way No compression is.
 - **Above 60 fps:** TikTok officially supports up to 60 fps. Higher frame
   rates may not be accepted by TikTok, and an app can't change that.
-- Outputs are saved next to the original video: `<name>_optimized.mp4`
+- **Videos up to 300 MB** can be opened. For bigger files, trim them or
+  export at a lower bitrate (see
+  [Recommended export settings](#recommended-export-settings)).
+- Outputs are saved next to the original video: `<name>_rinuploader.mp4`
   (No compression), `<name>_hdr.mp4` (HDR Natural) or `<name>_hdr_vivid.mp4`
-  (HDR Vivid). Your original is never changed.
+  (HDR Vivid). Your original is never changed. (Version 0.1.0 named the
+  No compression output `<name>_optimized.mp4`.)
 
 ## Reporting a bug
 
@@ -90,12 +110,12 @@ GitHub account). It helps a lot to include:
 
 - **What you did**: which option (No compression, or HDR with Natural or
   Vivid), and whether **Use Nvidia GPU** was on.
-- **What happened**: the error message shown in the app (you can select and
-  copy it), or a screenshot.
+- **What happened**: the error message shown in the app (click **Copy
+  error**, or select the text and copy it), or a screenshot.
 - **About the video**: resolution, frame rate, length, and where it came from
   (phone, editing app, screen recording…). The app shows most of this when
   you pick the video.
-- **Your rinuploader version** (the release you downloaded, e.g. `v0.1.0`;
+- **Your rinuploader version** (the release you downloaded, e.g. `v0.2.0`;
   or right-click `rinuploader.exe` → **Properties** → **Details**) and your
   Windows version.
 
