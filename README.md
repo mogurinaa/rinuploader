@@ -14,8 +14,7 @@ rinuploader is an independent tool. It is not made by, affiliated with or
 endorsed by TikTok.
 
 > [!WARNING]
-> **rinuploader is still in testing. Expect bugs.** Keep a copy of your
-> original videos.
+> **rinuploader is still in testing. Expect bugs.**
 >
 > If something goes wrong, please **[report it here](../../issues/new)**
 > so it can be found and fixed. See [Reporting a bug](#reporting-a-bug).
