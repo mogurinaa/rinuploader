@@ -100,8 +100,7 @@ the app won't install it.
   [Recommended export settings](#recommended-export-settings)).
 - Outputs are saved next to the original video: `<name>_rinuploader.mp4`
   (No compression), `<name>_hdr.mp4` (HDR Natural) or `<name>_hdr_vivid.mp4`
-  (HDR Vivid). Your original is never changed. (Version 0.1.0 named the
-  No compression output `<name>_optimized.mp4`.)
+  (HDR Vivid). Your original is never changed.
 
 ## Reporting a bug
 
