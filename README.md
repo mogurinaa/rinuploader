@@ -80,10 +80,6 @@ there is one, it shows what's new and asks whether to update. Click
 **Update now** and it downloads the update, replaces itself and restarts.
 Click **Later** to keep using your current version.
 
-Every update is digitally signed, and the app checks that signature
-before installing. If a download wasn't signed with the developer's key,
-the app won't install it.
-
 ## Good to know
 
 - **The first launch may show a Windows SmartScreen warning** ("Windows
@@ -116,8 +112,6 @@ GitHub account). It helps a lot to include:
 - **Your rinuploader version** (the release you downloaded, e.g. `v0.2.0`;
   or right-click `rinuploader.exe` → **Properties** → **Details**) and your
   Windows version.
-
-Please don't upload private videos to a public issue.
 
 ## Licenses
 
