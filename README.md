@@ -13,6 +13,13 @@ TikTok.
 rinuploader is an independent tool. It is not made by, affiliated with or
 endorsed by TikTok.
 
+> [!WARNING]
+> **rinuploader is still in testing. Expect bugs.** Keep a copy of your
+> original videos.
+>
+> If something goes wrong, please **[report it here](../../issues/new)**
+> so it can be found and fixed. See [Reporting a bug](#reporting-a-bug).
+
 ## Download
 
 Get `rinuploader.exe` from the **[latest release](../../releases/latest)**.
@@ -75,6 +82,24 @@ the app won't install it.
 - Outputs are saved next to the original video: `<name>_optimized.mp4`
   (No compression), `<name>_hdr.mp4` (HDR Natural) or `<name>_hdr_vivid.mp4`
   (HDR Vivid). Your original is never changed.
+
+## Reporting a bug
+
+Open a new issue on the **[Issues page](../../issues)** (you need a free
+GitHub account). It helps a lot to include:
+
+- **What you did**: which option (No compression, or HDR with Natural or
+  Vivid), and whether **Use Nvidia GPU** was on.
+- **What happened**: the error message shown in the app (you can select and
+  copy it), or a screenshot.
+- **About the video**: resolution, frame rate, length, and where it came from
+  (phone, editing app, screen recording…). The app shows most of this when
+  you pick the video.
+- **Your rinuploader version** (the release you downloaded, e.g. `v0.1.0`;
+  or right-click `rinuploader.exe` → **Properties** → **Details**) and your
+  Windows version.
+
+Please don't upload private videos to a public issue.
 
 ## Licenses
 
