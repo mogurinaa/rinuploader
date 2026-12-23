@@ -1,5 +1,10 @@
 # rinuploader
 
+> [!IMPORTANT]
+> **Deprecated:** rinuploader is no longer developed here. It has been
+> integrated into [rin-media-util](https://github.com/mogurinaa/rin-media-util).
+> Existing releases remain available below.
+
 A small Windows app that prepares your videos before you upload them to
 TikTok.
 
